@@ -1,0 +1,14 @@
+C:\Users\Admin\OneDrive\Documents\linh1234\QLNV\QLNV\obj\Debug\QLNV.vbproj.AssemblyReference.cache
+C:\Users\Admin\OneDrive\Documents\linh1234\QLNV\QLNV\obj\Debug\QLNV.F_DangKi.resources
+C:\Users\Admin\OneDrive\Documents\linh1234\QLNV\QLNV\obj\Debug\QLNV.F_DN.resources
+C:\Users\Admin\OneDrive\Documents\linh1234\QLNV\QLNV\obj\Debug\QLNV.Resources.resources
+C:\Users\Admin\OneDrive\Documents\linh1234\QLNV\QLNV\obj\Debug\QLNV.vbproj.GenerateResource.cache
+C:\Users\Admin\OneDrive\Documents\linh1234\QLNV\QLNV\obj\Debug\QLNV.vbproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Documents\linh1234\QLNV\QLNV\bin\Debug\QLNV.exe.config
+C:\Users\Admin\OneDrive\Documents\linh1234\QLNV\QLNV\bin\Debug\QLNV.exe
+C:\Users\Admin\OneDrive\Documents\linh1234\QLNV\QLNV\bin\Debug\QLNV.pdb
+C:\Users\Admin\OneDrive\Documents\linh1234\QLNV\QLNV\bin\Debug\QLNV.xml
+C:\Users\Admin\OneDrive\Documents\linh1234\QLNV\QLNV\obj\Debug\QLNV.exe
+C:\Users\Admin\OneDrive\Documents\linh1234\QLNV\QLNV\obj\Debug\QLNV.xml
+C:\Users\Admin\OneDrive\Documents\linh1234\QLNV\QLNV\obj\Debug\QLNV.pdb
+C:\Users\Admin\OneDrive\Documents\linh1234\QLNV\QLNV\obj\Debug\QLNV.QLNV.resources
